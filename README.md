@@ -1,6 +1,6 @@
-# AI Freelancer Proposal Generator Dashboard
+# AI Proposal Generator Dashboard
 
-A full-stack, responsive web application built with Next.js App Router and integrated with the Google Gemini API. It allows freelance developers to generate highly customized, professional project proposals/pitches in seconds.
+A full-stack, responsive web application built with Next.js App Router and integrated with the Google Gemini API. It allows  developers to generate highly customized, professional project proposals/pitches in seconds.
 
 ## 🚀 Key Features
 - **Modern Next.js Architecture:** Built on Next.js 14 utilizing Client Components, Route Handlers (API endpoints), and modern React state patterns.
